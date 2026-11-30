@@ -7,7 +7,7 @@ This project focuses on functional testing of the Purchase Module in Odoo 18. Th
 
 # Application Under Test
 - Application: Odoo
-- Version: Odoo 18.0
+- Version: Odoo 18.0(https://runbot.odoo.com/.)
 - Module: Purchase
 - Environment: Odoo Runbot 
 - Testing Type: Manual Functional Testing
@@ -31,7 +31,6 @@ This project focuses on functional testing of the Purchase Module in Odoo 18. Th
 - Prepared a test summary report.
 
 # Tools Used
-- Odoo 18.0 Runbot
 - Jira 
 - Microsoft Excel 
 - XMind
