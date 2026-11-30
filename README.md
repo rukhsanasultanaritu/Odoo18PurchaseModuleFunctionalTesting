@@ -20,3 +20,18 @@ This project focuses on functional testing of the Purchase Module in Odoo 18. Th
 - RFQ creation
 - Purchase Order confirmation
 - Purchase Order report printing and downloading
+
+# Testing Activities
+- Created and executed functional test cases.
+- Performed positive and negative testing.
+- Validated mandatory fields and input data.
+- Identified and documented defects.
+- Assigned severity and priority to defects.
+- Performed retesting of reported defects.
+- Prepared a test summary report.
+
+# Tools Used
+- Odoo 18.0 Runbot
+- Jira 
+- Microsoft Excel 
+- XMind 
