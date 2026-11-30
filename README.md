@@ -34,4 +34,17 @@ This project focuses on functional testing of the Purchase Module in Odoo 18. Th
 - Odoo 18.0 Runbot
 - Jira 
 - Microsoft Excel 
-- XMind 
+- XMind
+
+# Project Deliverables
+- Mind Map
+- Test Plan
+- Test Case Execution Report
+- Defect Reports
+- Test Summary Report
+  
+# Defect Reporting
+
+# Author
+Rukhsana Sultana Ritu
+Aspiring Software QA Engineer | CSE Graduate
