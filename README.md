@@ -29,16 +29,6 @@ This project focuses on functional testing of the Purchase Module in Odoo 18. Th
 - Assigned severity and priority to defects.
 - Prepared a test summary report.
 
-## Testing Outcomes
-| Metric | Result |
-|---|---:|
-| Total Executed | **33** |
-| Pass Rate | **63.64%** |
-| Passed | **21** |
-| Failed | **12** |
-
-![Test Execution Summary](Screenshots/test-execution-chart.png)
-
 # Tools Used
 - Jira 
 - Microsoft Excel 
