@@ -7,7 +7,7 @@ This project focuses on functional testing of the Purchase Module in Odoo 18. Th
 
 # Application Under Test
 - Application: Odoo
-- Version: Odoo 18.0(https://runbot.odoo.com/.)
+- Version: [Odoo 18.0](https://runbot.odoo.com/)
 - Module: Purchase
 - Environment: Odoo Runbot 
 - Testing Type: Manual Functional Testing
@@ -43,6 +43,7 @@ This project focuses on functional testing of the Purchase Module in Odoo 18. Th
 - Test Summary Report
   
 # Defect Reporting
+[BUG Report in Jira](https://sultanaritu673.atlassian.net/?continue=https%3A%2F%2Fsultanaritu673.atlassian.net%2Fwelcome%2Fsoftware%3FprojectId%3D10034&atlOrigin=eyJpIjoiNTk5Mzg4MWQ1MjNiNDFiMTk1Mzc1ZWJmOTg4ZDhlM2EiLCJwIjoiamlyYS1zb2Z0d2FyZSJ9)
 
 # Author
 Rukhsana Sultana Ritu
