@@ -9,7 +9,7 @@ This project focuses on functional testing of the Purchase Module in Odoo 18. Th
 - Application: Odoo
 - Version: [Odoo 18.0](https://runbot.odoo.com/)
 - Module: Purchase
-- Environment: Odoo Runbot 
+- Environment: Odoo Runbot(Community)
 - Testing Type: Manual Functional Testing
 
 # Testing Scope
@@ -27,7 +27,6 @@ This project focuses on functional testing of the Purchase Module in Odoo 18. Th
 - Validated mandatory fields and input data.
 - Identified and documented defects.
 - Assigned severity and priority to defects.
-- Performed retesting of reported defects.
 - Prepared a test summary report.
 
 # Tools Used
@@ -36,15 +35,16 @@ This project focuses on functional testing of the Purchase Module in Odoo 18. Th
 - XMind
 
 # Project Deliverables
-- Mind Map
+- Test Mind Map
 - Test Plan
 - Test Case Execution Report
 - Defect Reports
 - Test Summary Report
   
 # Defect Reporting
-[BUG Report in Jira](https://sultanaritu673.atlassian.net/?continue=https%3A%2F%2Fsultanaritu673.atlassian.net%2Fwelcome%2Fsoftware%3FprojectId%3D10034&atlOrigin=eyJpIjoiNTk5Mzg4MWQ1MjNiNDFiMTk1Mzc1ZWJmOTg4ZDhlM2EiLCJwIjoiamlyYS1zb2Z0d2FyZSJ9)
+[View Bug Reports in Jira](https://sultanaritu673.atlassian.net/?continue=https%3A%2F%2Fsultanaritu673.atlassian.net%2Fwelcome%2Fsoftware%3FprojectId%3D10034&atlOrigin=eyJpIjoiNTk5Mzg4MWQ1MjNiNDFiMTk1Mzc1ZWJmOTg4ZDhlM2EiLCJwIjoiamlyYS1zb2Z0d2FyZSJ9)
 
 # Author
 Rukhsana Sultana Ritu
+
 Aspiring Software QA Engineer | CSE Graduate
